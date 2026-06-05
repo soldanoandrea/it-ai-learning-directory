@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R — A–Z IT &amp; AI Learning Directory</title>
+<meta name="description" content="IT, AI, Azure and Microsoft Power Platform topics starting with R — curated learning resources and references.">
+<link rel="canonical" href="https://soldanoandrea.github.io/it-ai-learning-directory/R.html">
+<style>:root{color-scheme:light dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#16202c;background:#f7f9fc}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.1rem}
+/* top bar */
+.topbar{background:#fff;border-bottom:1px solid #e7ebf0;position:sticky;top:0;z-index:20}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:#16202c}
+.brand img{width:34px;height:34px;display:block}
+.brand b{font-size:1.05rem;font-weight:700;letter-spacing:-.01em}
+.brand span{color:#516074;font-weight:400}
+.topbar .cta{font-size:.85rem;text-decoration:none;color:#0b57d0;font-weight:600;padding:.4rem .8rem;border:1px solid #cfe0fb;border-radius:8px}
+.topbar .cta:hover{background:#eef3fd}
+/* hero / page head */
+.head{background:#fff;border-bottom:1px solid #e7ebf0;padding:1.3rem 0 .3rem}
+.head h1{font-size:1.45rem;margin:.1rem 0}
+.head p.tag{color:#516074;margin:.2rem 0 1rem;max-width:70ch}
+nav.alpha{display:flex;flex-wrap:wrap;gap:.28rem;padding-bottom:1.1rem}
+.nav-letter{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:7px;font-weight:600;text-decoration:none;font-size:.92rem}
+a.nav-letter{color:#0b57d0;background:#eef3fd}
+a.nav-letter:hover{background:#d9e6fb}
+.nav-letter.active{background:#0b57d0;color:#fff}
+.nav-letter.disabled{color:#b7c0cc;background:#f1f4f8}
+/* content */
+main{padding:1.6rem 0 2.5rem}
+main .card{background:#fff;border:1px solid #e7ebf0;border-radius:12px;padding:.4rem 1.4rem}
+h2.section{font-size:2rem;margin:1rem 0;color:#0b57d0}
+.entry{padding:.95rem 0;border-bottom:1px solid #eef1f4}
+.entry:last-child{border-bottom:none}
+.entry .term{font-size:1.12rem;font-weight:700;margin:0}
+.entry .term a{color:#0b57d0;text-decoration:none}
+.entry .term a:hover{text-decoration:underline}
+.entry .desc{color:#42505f;margin:.25rem 0 .5rem}
+.links{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.links a{font-size:.82rem;text-decoration:none;padding:.2rem .6rem;border-radius:999px;border:1px solid #dbe2ea;color:#33414f;white-space:nowrap}
+.links a:hover{border-color:#0b57d0;color:#0b57d0}
+.links a.official{background:#eef3fd;border-color:#cfe0fb;color:#0b57d0;font-weight:600}
+.links a.yt{color:#c4302b;border-color:#f0cfcd}
+.links a.fb{color:#1877f2;border-color:#cfe0fb}
+/* footer */
+.site-footer{background:#0e1726;color:#aeb9c7}
+.site-footer .wrap{display:flex;flex-wrap:wrap;gap:2rem;padding:2.2rem 1.1rem 1.4rem}
+.site-footer .col{flex:1;min-width:180px}
+.site-footer .col h4{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+.site-footer .brand b{color:#fff}
+.site-footer a{color:#aeb9c7;text-decoration:none}
+.site-footer a:hover{color:#fff}
+.site-footer .mini{display:flex;flex-wrap:wrap;gap:.3rem;max-width:230px}
+.site-footer .mini a{padding:.1rem .42rem;border:1px solid #2a3a52;border-radius:6px;font-size:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;line-height:1.9}
+.bottombar{border-top:1px solid #1d2a3e}
+.bottombar .wrap{padding:.9rem 1.1rem;font-size:.8rem;color:#7c8aa0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+.links a.lang{background:#f1f4f8;border-color:#dbe2ea;color:#516074;font-weight:600;font-size:.74rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><a class="brand" href="index.html"><img src="logo.svg" alt=""><b>A–Z IT &amp; AI <span>Directory</span></b></a><a class="cta" href="https://www.esamatic.it" target="_blank" rel="noopener">Courses by Esamatic ↗</a></div></div>
+<div class="head"><div class="wrap"><h1>A–Z IT &amp; AI Learning Directory</h1><p class="tag">A curated, alphabetical index of IT, AI, Azure and Microsoft Power Platform topics — each term links to a learning resource, plus official docs, video and social references.</p>
+<nav class="alpha"><a class="nav-letter" href="num.html">#</a><a class="nav-letter" href="A.html">A</a><a class="nav-letter" href="B.html">B</a><a class="nav-letter" href="C.html">C</a><a class="nav-letter" href="D.html">D</a><a class="nav-letter" href="E.html">E</a><a class="nav-letter" href="F.html">F</a><a class="nav-letter" href="G.html">G</a><a class="nav-letter" href="H.html">H</a><a class="nav-letter" href="I.html">I</a><span class="nav-letter disabled">J</span><a class="nav-letter" href="K.html">K</a><a class="nav-letter" href="L.html">L</a><a class="nav-letter" href="M.html">M</a><a class="nav-letter" href="N.html">N</a><a class="nav-letter" href="O.html">O</a><a class="nav-letter" href="P.html">P</a><a class="nav-letter" href="Q.html">Q</a><span class="nav-letter active">R</span><a class="nav-letter" href="S.html">S</a><a class="nav-letter" href="T.html">T</a><a class="nav-letter" href="U.html">U</a><a class="nav-letter" href="V.html">V</a><a class="nav-letter" href="W.html">W</a><span class="nav-letter disabled">X</span><a class="nav-letter" href="Y.html">Y</a><span class="nav-letter disabled">Z</span></nav></div></div>
+<main><div class="wrap">
+  <h2 class="section">R</h2>
+  <div class="card">
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/courses/rapid-introduction-to-html-css-and-javascript-courseware">Rapid Introduction to HTML, CSS, and JavaScript</a></p>
+      <p class="desc">Fast-paced hands-on introduction to the three major client-side web languages: HTML, CSS, and JavaScript.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/training/modules/build-first-html-webpage/">Microsoft Learn</a>
+        <a class="yt" href="https://www.youtube.com/watch?v=pWRrsqyA574">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftdeveloper">Facebook</a>
+        <a href="https://www.webucator.com/html-training/course/rapid-introduction-html-css-javascript/">Webucator</a>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/Tutorials">MDN Web Docs</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/copilot-webinar">Recupera 3 ore a settimana per persona.Senza cambiare strumenti.</a></p>
+      <p class="desc">Automazione dei processi per recuperare ore di lavoro a settimana senza sostituire gli strumenti aziendali esistenti.</p>
+      <div class="links">
+        <a class="official" href="https://www.microsoft.com/it-it/power-platform/products/power-automate/">Power Automate</a>
+        <a class="yt" href="https://www.youtube.com/@MicrosoftPowerPlatform">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftpowerplatform/">Facebook</a>
+        <a href="https://www.microsoft.com/en-us/power-platform/products/power-automate/topics/business-process/business-process-automation-benefits">Benefici automazione</a>
+        <a href="https://learn.microsoft.com/it-it/power-automate/">Power Automate docs</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/formazione/power-platform/rinnovo">Requisiti e rinnovo delle certificazioni Power Platform</a></p>
+      <p class="desc">Regole e processo per rinnovare le certificazioni Microsoft tramite valutazione online gratuita su Microsoft Learn.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification">Microsoft Learn</a>
+        <a class="yt" href="https://www.youtube.com/watch?v=fqLDcr2dQ2k">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/MicrosoftLearn">Facebook</a>
+        <a href="https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification-faq">FAQ rinnovo</a>
+        <a href="https://learn.microsoft.com/en-us/credentials/certifications/">Tutte le certificazioni</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/return-policy">Resi e Rimborsi</a></p>
+      <p class="desc">Diritto di recesso, resi e rimborsi negli acquisti online secondo il Codice del Consumo italiano.</p>
+      <div class="links">
+        <a class="official" href="https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/diritti-del-consumatore/diritto-di-recesso">MIMIT</a>
+        <a class="yt" href="https://www.youtube.com/watch?v=Yr0Y5J8Yx3E">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/mimit.gov.it">Facebook</a>
+        <a href="https://www.mimit.gov.it/it/assistenza/domande-frequenti/diritto-di-recesso-domande-frequenti-faq">FAQ recesso MIMIT</a>
+        <a href="https://movimentoconsumatori.it/settori/acquisti-e-servizi/info/697-diritto-di-recesso-negli-acquisti">Movimento Consumatori</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/resources/power-platform">Resources and Study Support for Microsoft Power Platform</a></p>
+      <p class="desc">Official Microsoft Power Platform documentation, guided training paths, videos and how-to resources for self-paced study.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/power-platform/">Power Platform Docs</a>
+        <a class="yt" href="https://www.youtube.com/@MicrosoftPowerPlatform">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/groups/microsoft.power.platform/">Facebook</a>
+        <a href="https://www.microsoft.com/en-us/power-platform/resources">Resources Hub</a>
+        <a href="https://learn.microsoft.com/en-us/training/powerplatform/">Power Platform Training</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/resources/azure-ai">Resources &amp; study support — Azure AI</a></p>
+      <p class="desc">Official Microsoft resources, training paths and documentation for learning and building with Azure AI services.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/ai/">AI Learning Hub</a>
+        <a class="yt" href="https://www.youtube.com/@MicrosoftDeveloper">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftazure/">Facebook</a>
+        <a href="https://learn.microsoft.com/en-us/azure/ai-services">Azure AI Docs</a>
+        <a href="https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/">AI Apps Path</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/return-policy">Returns &amp; Refunds</a></p>
+      <p class="desc">Consumer rights on returns and refunds, including federal protections, defective goods and store policy obligations.</p>
+      <div class="links">
+        <a class="official" href="https://consumer.ftc.gov/search-terms/refunds">FTC Consumer Advice</a>
+        <a class="yt" href="https://www.youtube.com/@FTC">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/federaltradecommission">Facebook</a>
+        <a href="https://www.findlaw.com/consumer/consumer-transactions/return-policies-and-refunds.html">FindLaw Returns</a>
+        <a href="https://www.findlaw.com/consumer/consumer-transactions/customer-returns-and-refund-laws-by-state.html">Refunds by State</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/extensibility/tooling-ribbon-xrmtoolbox">Ribbon Workbench &amp; XrmToolBox</a></p>
+      <p class="desc">Ribbon Workbench in XrmToolBox per personalizzare ribbon e command bar di Dynamics 365 e app model-driven.</p>
+      <div class="links">
+        <a class="official" href="https://www.xrmtoolbox.com/plugins/RibbonWorkbench2016/">XrmToolBox</a>
+        <a class="yt" href="https://www.youtube.com/c/mspowerplatform">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftpowerplatform">Facebook</a>
+        <a href="https://www.develop1.net/public/rwb/ribbonworkbench.aspx">Develop1 Ribbon Workbench</a>
+        <a href="https://carldesouza.com/ribbon-workbench-xrmtoolbox/">Guida Carl de Souza</a>
+        <a class="lang" href="https://it.esamatic.it/estendibilita/tooling-ribbon-xrmtoolbox">IT ↗</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/partner/microsoft-italia/rinnovo">Rinnovo e mantenimento della partnership Microsoft</a></p>
+      <p class="desc">Requisiti per rinnovare e mantenere le designazioni Solutions Partner Microsoft tramite il Partner Capability Score.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/partner-center/membership/partner-capability-score">Microsoft Learn</a>
+        <a class="yt" href="https://www.youtube.com/user/mspartner">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/mspartner/">Facebook</a>
+        <a href="https://learn.microsoft.com/en-us/partner-center/membership/solutions-partner-faq">Solutions Partner FAQ</a>
+        <a href="https://learn.microsoft.com/en-us/partner-center/insights/solution-partner-designation-qualification-criteria">Qualification Criteria</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/risorse/azure-ai">Risorse e supporto allo studio — Azure AI</a></p>
+      <p class="desc">Risorse ufficiali di apprendimento e supporto allo studio per i servizi Azure AI di Microsoft.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/it-it/azure/ai-services/">Microsoft Learn</a>
+        <a class="yt" href="https://www.youtube.com/@MicrosoftAzure">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftazure">Facebook</a>
+        <a href="https://learn.microsoft.com/en-us/dotnet/ai/resources/azure-ai">Risorse Azure AI .NET</a>
+        <a href="https://learn.microsoft.com/en-us/training/">Microsoft Learn Training</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/risorse/power-platform">Risorse e Supporto allo Studio per Microsoft Power Platform</a></p>
+      <p class="desc">Percorsi di formazione, documentazione e risorse ufficiali per studiare Microsoft Power Platform.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/it-it/training/powerplatform/">Microsoft Learn</a>
+        <a class="yt" href="https://www.youtube.com/@MicrosoftPowerPlatform">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftpowerplatform">Facebook</a>
+        <a href="https://www.microsoft.com/it-it/power-platform">Power Platform</a>
+        <a href="https://www.microsoft.com/en-us/power-platform/training-workshops">Workshop in a Day</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/formazione/power-platform/roadmap">Roadmap delle Certificazioni Power Platform</a></p>
+      <p class="desc">Percorso delle certificazioni Power Platform su livelli fundamentals, associate ed expert.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/credentials/browse/?products=power-platform">Microsoft Learn</a>
+        <a class="yt" href="https://www.youtube.com/watch?v=l-uPxsSEjQ8">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftpowerplatform">Facebook</a>
+        <a href="https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/">Fundamentals</a>
+        <a href="https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/">Developer Associate</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/partner/microsoft-italia/roadmap">Roadmap per diventare Microsoft Partner</a></p>
+      <p class="desc">Roadmap per diventare Microsoft Partner: iscrizione al Partner Center, competenze, certificazioni e designazioni Solutions Partner.</p>
+      <div class="links">
+        <a class="official" href="https://www.esamatic.it/partner/microsoft-italy/roadmap">Esamatic</a>
+        <a class="yt" href="https://www.youtube.com/user/mspartner">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/mspartner/">Facebook</a>
+        <a href="https://partner.microsoft.com/en-us/partnership">Microsoft Partnership</a>
+        <a href="https://learn.microsoft.com/en-us/partner-center/membership/introduction-to-pcs">Solutions Partner Intro</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/partner/microsoft-italy/roadmap">Roadmap to Become a Microsoft Partner</a></p>
+      <p class="desc">Step-by-step path to a Microsoft Solutions Partner designation: enroll, build skills, attribute customers, meet requirements.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/partner-center/membership/introduction-to-pcs">Solutions Partner</a>
+        <a class="yt" href="https://www.youtube.com/user/msPartner">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/mspartner/">Facebook</a>
+        <a href="https://www.microsoft.com/en-us/americas-partner-blog/2023/06/15/six-easy-steps-to-becoming-a-microsoft-partner/">Six Easy Steps</a>
+        <a href="https://partner.microsoft.com/en-US/">Join Program</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/methodologies/power-platform/roles">Roles and Responsibilities in Power Platform Projects</a></p>
+      <p class="desc">Defining project roles, tasks, and a RACI matrix for Power Platform adoption: admins, architects, makers, and governance.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/power-platform/guidance/adoption/roles">Define Roles</a>
+        <a class="yt" href="https://www.youtube.com/c/mspowerplatform">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/mspowerapps/">Facebook</a>
+        <a href="https://learn.microsoft.com/en-us/power-platform/guidance/adoption/community-core-team">Core Team Roles</a>
+        <a href="https://learn.microsoft.com/en-us/power-platform/guidance/adoption/pp-admin">Admin Role</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/area-served/roma">Roma</a></p>
+      <p class="desc">Capitale d&#x27;Italia e capoluogo del Lazio, città storica e amministrativa.</p>
+      <div class="links">
+        <a class="official" href="https://www.comune.roma.it/">Roma Capitale</a>
+        <a class="yt" href="https://www.youtube.com/@RomaCapitale">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/RomaCapitale/">Facebook</a>
+        <a href="https://it.wikipedia.org/wiki/Roma">Wikipedia</a>
+        <a href="https://www.turismoroma.it/">Turismo Roma</a>
+        <a class="lang" href="https://it.esamatic.it/area-served/roma">IT ↗</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/blog/rpa-vs-bpa-understanding-the-differences-and-synergies-in-business-process-automation">RPA vs BPA: Comprendere le Differenze e le Sinergie nell&amp;#x27;Automazione dei Processi Aziendali</a></p>
+      <p class="desc">Differenze e sinergie tra automazione robotica dei processi (RPA) e automazione dei processi aziendali (BPA).</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction">Microsoft Learn</a>
+        <a class="yt" href="https://www.youtube.com/watch?v=9URn7iFn3vs">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftpowerplatform">Facebook</a>
+        <a href="https://appian.com/blog/acp/process-automation/bpa-vs-rpa">Appian RPA vs BPA</a>
+        <a href="https://www.pipefy.com/blog/rpa-vs-bpa/">Pipefy Comparison</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://www.esamatic.it/blog/rpa-vs-bpa-understanding-the-differences-and-synergies-in-business-process-automation">RPA vs BPA: Understanding the Differences and Synergies in Business Process Automation</a></p>
+      <p class="desc">RPA automates discrete tasks via bots; BPA orchestrates whole processes, and the two often complement each other.</p>
+      <div class="links">
+        <a class="official" href="https://www.microsoft.com/en/power-platform/products/power-automate">Power Automate RPA</a>
+        <a class="yt" href="https://www.youtube.com/watch?v=HUq6ZQhOpbk">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/mspowerautomate/">Facebook</a>
+        <a href="https://appian.com/blog/acp/process-automation/bpa-vs-rpa">Appian blog</a>
+        <a href="https://www.pipefy.com/blog/rpa-vs-bpa/">Pipefy guide</a>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="term"><a href="https://it.esamatic.it/metodologie/power-platform/ruoli">Ruoli e responsabilità nei progetti Power Platform</a></p>
+      <p class="desc">Ruoli chiave nei progetti Power Platform: solution architect, consulente funzionale, sviluppatore, amministratore e citizen developer.</p>
+      <div class="links">
+        <a class="official" href="https://learn.microsoft.com/en-us/power-platform/guidance/adoption/roles">Microsoft Learn</a>
+        <a class="yt" href="https://www.youtube.com/watch?v=9SL-Cqyc4uM">YouTube</a>
+        <a class="fb" href="https://www.facebook.com/microsoftpowerplatform">Facebook</a>
+        <a href="https://learn.microsoft.com/en-us/training/paths/solution-architect-data/">Solution Architect Path</a>
+        <a href="https://learn.microsoft.com/en-us/credentials/certifications/power-platform-solution-architect-expert/">Solution Architect Cert</a>
+      </div>
+    </div>
+  </div>
+</div></main>
+<footer class="site-footer"><div class="wrap"><div class="col"><a class="brand" href="index.html" style="text-decoration:none"><b>A–Z IT &amp; AI Directory</b></a><p>A curated alphabetical index of IT, AI, Azure and Microsoft Power Platform topics, with learning resources and references.</p></div><div class="col"><h4>Browse A–Z</h4><div class="mini"><a href="num.html">#</a><a href="A.html">A</a><a href="B.html">B</a><a href="C.html">C</a><a href="D.html">D</a><a href="E.html">E</a><a href="F.html">F</a><a href="G.html">G</a><a href="H.html">H</a><a href="I.html">I</a><a style="opacity:.4;pointer-events:none">J</a><a href="K.html">K</a><a href="L.html">L</a><a href="M.html">M</a><a href="N.html">N</a><a href="O.html">O</a><a href="P.html">P</a><a href="Q.html">Q</a><a href="R.html">R</a><a href="S.html">S</a><a href="T.html">T</a><a href="U.html">U</a><a href="V.html">V</a><a href="W.html">W</a><a style="opacity:.4;pointer-events:none">X</a><a href="Y.html">Y</a><a style="opacity:.4;pointer-events:none">Z</a></div></div><div class="col"><h4>Resources</h4><ul><li><a href="https://www.esamatic.it" target="_blank" rel="noopener">Esamatic (EN)</a></li><li><a href="https://it.esamatic.it" target="_blank" rel="noopener">Esamatic (IT)</a></li><li><a href="https://www.esamatic.it/corsi" target="_blank" rel="noopener">Corsi Microsoft</a></li><li><a href="https://www.esamatic.it/blog" target="_blank" rel="noopener">Blog</a></li></ul></div></div><div class="bottombar"><div class="wrap"><span>Learning courses &amp; guides by <a href="https://www.esamatic.it">Esamatic</a>. External links belong to their respective owners.</span><span>© Esamatic</span></div></div></footer>
+</body>
+</html>

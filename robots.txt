@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soldanoandrea.github.io/it-ai-learning-directory/sitemap.xml
